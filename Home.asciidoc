@@ -4,4 +4,3 @@ This repository contains applications for end users.
 
 Additionally it comes with a graphical user interface for the reasoner, replacing the GPL-licensed one in nars_gui. This GUI is at a primitive stage but is functional and will be continuously improved.
 
-Also note that this repository references the latest stable release of OpenNARS as a dependency, and not the newest development version's snapshot, which makes sure that functionality end user depend on does not break during reasoner development.
